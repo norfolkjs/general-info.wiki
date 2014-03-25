@@ -1,5 +1,3 @@
-## No Starch Press
-
 ### Contact Info:
 [usergroups@nostarch.com](mailto:usergroups@nostarch.com)
 
