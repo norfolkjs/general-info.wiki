@@ -1,4 +1,4 @@
-## Our Awesome Sponsors!
+### Our Awesome Sponsors!
 
 * [No Starch Press User Group Program](No-Starch-Press)
 * [O'Reilly User Group Program](O'Reilly-User-Group-Program)
