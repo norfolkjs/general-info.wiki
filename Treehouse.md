@@ -5,5 +5,5 @@
   * T-Shirts
   * Stickers
 
-### URL
+### Website
 [Treehouse Site](teamtreehouse.com)
