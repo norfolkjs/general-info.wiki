@@ -5,3 +5,10 @@
 * [Focal Press Create Community Program](Focal-Press-Creative-Community-Program)
 * [PluralSight Training](PluralSight-Training)
 * [Treehouse](https://github.com/norfolkjs/general-info/wiki/Treehouse)
+* [Code School](http://codeschool.com)
+
+### Resources
+
+* [Node School](http://nodeschool.io)
+* [JS for Cats](http://jsforcats.com)
+* [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
