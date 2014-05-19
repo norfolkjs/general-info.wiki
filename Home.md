@@ -6,6 +6,7 @@
 * [PluralSight Training](PluralSight-Training)
 * [Treehouse](https://github.com/norfolkjs/general-info/wiki/Treehouse)
 * [Code School](http://codeschool.com)
+* [WintellectNow](http://www.wintellectnow.com)
 
 ### Resources
 
