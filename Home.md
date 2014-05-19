@@ -13,3 +13,4 @@
 * [Node School](http://nodeschool.io)
 * [JS for Cats](http://jsforcats.com)
 * [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
+* [W3Resource](http://www.w3resource.com/javascript-exercises/)
