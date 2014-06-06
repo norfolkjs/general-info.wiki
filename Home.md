@@ -15,3 +15,6 @@
 * [JS for Cats](http://jsforcats.com)
 * [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
 * [W3Resource](http://www.w3resource.com/javascript-exercises/)
+
+### Tutorials
+* [How to install Node on Mac/Linux using NVM](https://github.com/creationix/nvm#manual-install)
