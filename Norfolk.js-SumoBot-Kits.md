@@ -13,7 +13,7 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * Batteries (4 pack): $1.00
 * Plastic Kit Case: $2.75
 * Shipping: $2.00
-* Total Cost:  $60.27
+* **Total Cost:  $60.27**
 
 ### SumoBot Kit (without Arduino) ###
 
@@ -25,12 +25,12 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * Batteries (4 pack): $1.00
 * Plastic Kit Case: $2.75
 * Shipping: $2.00
-* Total: $34.31
+* **Total Cost: $34.31**
 
 ### Single Arduinos ###
 
 * [Arduino Uno R3](http://www.pololu.com/product/2191): $25.96
 * Shipping: $2.00
-* Total: $27.96
+* **Total Cost: $27.96**
 
 ** Lasercut/3-D printed parts will be provided by the 757 Makerspace	
