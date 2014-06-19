@@ -16,5 +16,11 @@
 * [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
 * [W3Resource](http://www.w3resource.com/javascript-exercises/)
 
+### NodeBots
+
+* [International NodeBots Day](https://github.com/nodebots/nodebotsday)
+* [Open Source Robot Kit](http://sumobotkit.com/)
+* [Norfolk.js SumoBot Kits]()
+
 ### Tutorials
 * [How to install Node on Mac/Linux using NVM](https://github.com/creationix/nvm#manual-install)
