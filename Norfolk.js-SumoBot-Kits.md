@@ -12,7 +12,8 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * 16mm Steel Bearing Balls: $0.50
 * Batteries (4 pack): $1.00
 * Plastic Kit Case: $1.00
-* #4 x 3/8" screws: $1.75
+* #4 x 3/8" screws: $0.60
+* [170-point breadboard](http://www.pololu.com/product/1487): $2.65
 * Shipping: $2.00
 * **Total Cost:  $60.27**
 
@@ -25,7 +26,8 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * 16mm Steel Bearing Balls: $0.50
 * Batteries (4 pack): $1.00
 * Plastic Kit Case: $1.00
-* #4 x 3/8" screws: $1.75
+* #4 x 3/8" screws: $0.60
+* [170-point breadboard](http://www.pololu.com/product/1487): $2.65
 * Shipping: $2.00
 * **Total Cost: $34.31**
 
