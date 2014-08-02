@@ -9,8 +9,8 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * [4-AA Battery Holder](http://www.pololu.com/product/1153): $1.07
 * [Lead Wires](http://www.pololu.com/product/1808): $0.89
 * Zip Ties/Rubber bands: $1.00
-* [16mm Steel Bearing Ball](http://www.amazon.com/gp/product/B00EYUTB2A): $0.50
-* Batteries (4 pack): $1.00
+* [16mm Steel Bearing Ball](http://www.amazon.com/gp/product/B00EYUTB2A): $1
+* Batteries (4 pack): $2.00
 * Plastic Kit Case: $1.00
 * #4 x 3/8" screws: $0.60
 * [170-point breadboard](http://www.pololu.com/product/1487): $2.65
@@ -23,8 +23,8 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * [4-AA Battery Holder](http://www.pololu.com/product/1153): $ 1.07
 * [Lead Wires](http://www.pololu.com/product/1808): $0.89
 * Zip Ties/Rubber bands: $1.00
-* [16mm Steel Bearing Ball](http://www.amazon.com/gp/product/B00EYUTB2A): $0.50
-* Batteries (4 pack): $1.00
+* [16mm Steel Bearing Ball](http://www.amazon.com/gp/product/B00EYUTB2A): $1
+* Batteries (4 pack): $2.00
 * Plastic Kit Case: $1.00
 * #4 x 3/8" screws: $0.60
 * [170-point breadboard](http://www.pololu.com/product/1487): $2.65
