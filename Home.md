@@ -1,3 +1,6 @@
+### Meetups
+* [What it takes to host a Norfolk.js Meetup](https://github.com/norfolkjs/general-info/wiki/Things-for-Each-Meetup)
+
 ### Our Awesome Sponsors!
 
 * [No Starch Press User Group Program](No-Starch-Press)
