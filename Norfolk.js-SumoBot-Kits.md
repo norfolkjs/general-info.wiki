@@ -15,12 +15,12 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * #4 x 3/8" screws: $0.60
 * [400-point breadboard](https://www.pololu.com/product/351): $3.38
 * Shipping: $1.70
-**Total Cost:  $62.61**
+* **Total Cost:  $62.61**
 
 ### Single Arduinos ###
 
 * [Arduino Uno R3](http://www.pololu.com/product/2191): $26.96
 * Shipping: $1.25
-**Total Cost: $27.96**
+* **Total Cost: $27.96**
 
 ** Lasercut/3-D printed parts will be provided by the 757 Makerspace **	
