@@ -4,7 +4,7 @@ Prices and shipping costs are estimated based on an order of 10+ items
 
 ### Full SumoBot Kit ###
 
-* [Arduino Uno R3](http://www.pololu.com/product/2191): $26.96
+* [SainSmart Arduino Uno](http://www.amazon.com/dp/B00E5WJSHK/ref=cm_sw_su_dp): $14.99
 * [Parallax (Futaba S148) Servos](http://www.pololu.com/product/536): $12.55 X 2
 * [4-AA Battery Holder](http://www.amazon.com/gp/product/B007Q2NR1O/ref=oh_aui_search_detailpage?ie=UTF8&amp;psc=1): $1.38
 * [Lead Wires](http://www.pololu.com/product/1808): $0.20 X 6
@@ -13,14 +13,8 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * Batteries (4 pack): $1.00
 * Plastic Kit Case: $1.00
 * #4 x 3/8" screws: $0.60
-* [400-point breadboard](https://www.pololu.com/product/351): $3.38
+* [170-point breadboard](https://www.pololu.com/product/1491): $2.65
 * Shipping: $1.70
-* **Total Cost:  $62.72**
+* **Total Cost:  $49.52**
 
-### Single Arduinos ###
-
-* [Arduino Uno R3](http://www.pololu.com/product/2191): $26.96
-* Shipping: $1.25
-* **Total Cost: $27.96**
-
-** Lasercut/3-D printed parts will be provided by the 757 Makerspace **	
+** Lasercut/3-D printed parts will be sponsored by the 757 Makerspace **	
