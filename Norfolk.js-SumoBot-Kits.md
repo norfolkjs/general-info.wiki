@@ -10,11 +10,11 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * [Lead Wires](http://www.pololu.com/product/1808): $0.20 X 6
 * Zip Ties: $0.10 X 4
 * [16mm Steel Bearing Ball](http://www.amazon.com/gp/product/B00EYUTB2A): $.20
-* Batteries (4 pack): $1.00
+* Batteries (4 pack): $1.30
 * Plastic Kit Case: $1.00
 * #4 x 3/8" screws: $0.60
 * [170-point breadboard](https://www.pololu.com/product/1491): $2.65
 * Shipping: $1.70
-* **Total Cost:  $49.52**
+* **Total Cost:  $49.82**
 
 ** Lasercut/3-D printed parts will be sponsored by the 757 Makerspace **	
