@@ -2,7 +2,7 @@
 
 Prices and shipping costs are estimated based on an order of 10+ items
 
-### Full SumoBot Kit ###
+### Full SumoBot Sponsor Kit ###
 
 * [SainSmart Arduino Uno](http://www.amazon.com/dp/B00E5WJSHK/ref=cm_sw_su_dp): $14.99
 * [Parallax (Futaba S148) Servos](http://www.pololu.com/product/536): $12.55 X 2
@@ -17,4 +17,4 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * Shipping: $1.70
 * **Total Cost:  $49.82**
 
-** Lasercut/3-D printed parts will be sponsored by the 757 Makerspace **	
+** Lasercut/3-D printed parts for sponsor kits will be cut by the 757 Makerspace **	
