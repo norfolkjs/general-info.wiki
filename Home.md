@@ -23,6 +23,7 @@
 * [International NodeBots Day](https://github.com/nodebots/nodebotsday)
 * [Open Source Robot Kit](http://sumobotkit.com/)
 * [Norfolk.js SumoBot Kits](Norfolk.js-SumoBot-Kits)
+* [Norfolk.js Runt Rover Parts List](Norfolk.js-Rover-Kits)
 
 ### Tutorials
 * [How to install Node on Mac/Linux using NVM](https://github.com/creationix/nvm#manual-install)
