@@ -7,9 +7,12 @@ To enable Developer Mode:
 1. With power off, press Esc+Refresh+Power.
 2. At the scary screen, hit Ctrl+D.
 3. At next scary screen, hit enter.
+(For an existing setup, skip 4-6)
 4. It will prepare the system from developer mode, let this run its course.
 5. When it reboots and for all subsequent reboots, hit Ctrl+D at the warning boot screen.
 6. This will have reinstalled the OS, so you will have lost ANYTHING and EVERYTHING you have done before. When it boots back up, setup as a brand new Chromebook.
+
+Login using the password `print4you`
 
 When logged in and in Developer Mode, do the following:
 
