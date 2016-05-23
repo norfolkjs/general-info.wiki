@@ -22,7 +22,7 @@
 
 * [International NodeBots Day](https://github.com/nodebots/nodebotsday)
 * [Open Source Robot Kit](http://sumobotkit.com/)
-* [Norfolk.js SumoBot Kits](Norfolk.js-SumoBot-Kits)
+* [Norfolk.js SumoBot Kits](Norfolk.js-SumoBot-Kits---2016)
 * [Norfolk.js Runt Rover Parts List](Norfolk.js-Rover-Kits)
 
 ### Tutorials
