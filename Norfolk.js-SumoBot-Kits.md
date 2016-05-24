@@ -12,11 +12,13 @@ Prices and shipping costs are estimated based on an order of 10+ items
 * [Lead Wires M-M](http://amzn.com/B005TZJ0AM) and [Lead Wires F-M](http://amzn.com/B00AC4NQYG): $0.20 X 5
 * [16mm Steel Bearing Ball](http://amzn.com/B00FTUIB16): $.75
 * Batteries (4 pack): $1.00
-* Plastic Kit Case: $1.00
 * #4 x 3/8" screws: $0.60
-* [170-point breadboard](https://www.pololu.com/product/1491): $2.65
 
 * [Wood-Cut Kits](https://github.com/ghtomcat/sumobot) and 3-D printed wheel holder: $20.00 (www.ponoko.com)
 
-* **Total Cost:  $57.77**
+* **Total Cost:  $54.12**
+
+Extras:
+* [170-point breadboard](https://www.pololu.com/product/1491): $2.65
+* Plastic Kit Case: $1.00
 	
