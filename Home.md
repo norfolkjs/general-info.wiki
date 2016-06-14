@@ -1,15 +1,6 @@
 ### Meetups
 * [What it takes to host a Norfolk.js Meetup](https://github.com/norfolkjs/general-info/wiki/Things-for-Each-Meetup)
 
-### Our Awesome Sponsors!
-
-* [No Starch Press User Group Program](No-Starch-Press)
-* [O'Reilly User Group Program](O'Reilly-User-Group-Program)
-* [PluralSight Training](PluralSight-Training)
-* [Treehouse](https://github.com/norfolkjs/general-info/wiki/Treehouse)
-* [Code School](http://codeschool.com)
-* [WintellectNow](http://www.wintellectnow.com)
-
 ### Resources
 
 * [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
@@ -24,6 +15,3 @@
 * [Open Source Robot Kit](http://sumobotkit.com/)
 * [Norfolk.js SumoBot Kits](Norfolk.js-SumoBot-Kits---2016)
 * [Norfolk.js Runt Rover Parts List](Norfolk.js-Rover-Kits)
-
-### Tutorials
-* [How to install Node on Mac/Linux using NVM](https://github.com/creationix/nvm#manual-install)
