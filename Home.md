@@ -1,6 +1,14 @@
 ### Meetups
 * [What it takes to host a Norfolk.js Meetup](https://github.com/norfolkjs/general-info/wiki/Things-for-Each-Meetup)
 
+### Libraries 
+The local library isn't just for books and magazines these days. Many offer courses on 3D printing, robotics, as well as online courses for development training.
+
+* [Virginia Beach Public Library main site](https://www.vbgov.com/government/departments/libraries/Pages/home.aspx)
+* [Virginia Beach Public Library 3D Printing](https://www.vbgov.com/government/departments/libraries/adults/teched/Pages/3-D-Printing.aspx)
+* [Virginia Beach Public Library Lynda.com Training](https://www.vbgov.com/government/departments/libraries/digital/Pages/Learn.aspx)
+
+
 ### Resources
 
 * [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
