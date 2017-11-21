@@ -11,21 +11,21 @@ The local library isn't just for books and magazines these days. Many offer cour
 * [Chesapeake Public Library main site](http://www.infopeake.org/)
 * [Chesapeake Public Library Online Training via Universal Class](https://chesapeakecentralva.universalclass.com/barcode-login.htm)
 
-### Resources available for Active Duty / Veterans
+### Resources Available To Active Duty / Veterans
 
 * [Free SalesForce Certification](https://veterans.force.com/NewVetForceHome)
 * [Microsoft Mil Academy](https://military.microsoft.com/programs/mssa/)
 
-### Resources available for Government (DoD) Contractors
+### Resources Available To Government (DoD) Contractors
 
 * [Free O'Reilly Safari subscription](http://www.doncio.navy.mil/chips/ArticleDetails.aspx?ID=6192)
 
-### Online Training offered to college students
+### Online Training Offered To College Students
 * [ODU Students - Lynda.com](odu.edu/lynda)
 * [William and Mary Students - Lynda.com](http://www.wm.edu/training/lynda)
 * [ECPI Students - Lynda.com](https://www.lynda.com/signin/organization)
 
-### General Free and Paid Resources
+### Resources Open To Everyone
 
 * [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
 * [Node School](http://nodeschool.io)
