@@ -7,7 +7,6 @@ The local library isn't just for books and magazines these days. Many offer cour
 * [Virginia Beach Public Library main site](https://www.vbgov.com/government/departments/libraries/Pages/home.aspx)
 * [Virginia Beach Public Library 3D Printing](https://www.vbgov.com/government/departments/libraries/adults/teched/Pages/3-D-Printing.aspx)
 * [Virginia Beach Public Library Online Training via Lynda.com](https://www.vbgov.com/government/departments/libraries/digital/Pages/Learn.aspx)
-
 * [Chesapeake Public Library main site](http://www.infopeake.org/)
 * [Chesapeake Public Library Online Training via Universal Class](https://chesapeakecentralva.universalclass.com/barcode-login.htm)
 
