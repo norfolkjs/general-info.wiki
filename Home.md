@@ -15,7 +15,7 @@ The local library isn't just for books and magazines these days. Many offer cour
 * [Free SalesForce Certification](https://veterans.force.com/NewVetForceHome)
 * [Microsoft Mil Academy](https://military.microsoft.com/programs/mssa/)
 
-### Resources Available To Government (DoD) Contractors
+### Resources Available To Active Duty / Veterans / Government (DoD) Contractors
 
 * [Free O'Reilly Safari subscription](http://www.doncio.navy.mil/chips/ArticleDetails.aspx?ID=6192)
 
