@@ -27,9 +27,10 @@ The local library isn't just for books and magazines these days. Many offer cour
 ### Resources Open To Everyone
 
 * [Codecademy JavaScript Track](http://www.codecademy.com/tracks/javascript)
-* [Node School](http://nodeschool.io)
+* [Codepen](https://codepen.io/)
 * [JS for Cats](http://jsforcats.com)
 * [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
+* [Node School](http://nodeschool.io)
 * [W3Resource](http://www.w3resource.com/javascript-exercises/)
 
 ### NodeBots
