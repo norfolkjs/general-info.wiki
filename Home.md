@@ -17,7 +17,9 @@ The local library isn't just for books and magazines these days. Many offer cour
 
 ### Resources Available To Active Duty / Veterans / (DoD) Contractors
 
-* [Free O'Reilly Safari subscription](http://www.doncio.navy.mil/chips/ArticleDetails.aspx?ID=6192)
+* Free O'Reilly Safari subscription - on-demand access to over 40k books & videos for tech, creative and business professionals
+  * [Navy](https://www.navymwrdigitallibrary.org/login) | [Army](http://mwrlibrary.armybiznet.com/) | [Air Force](https://www.my.af.mil/gcss-af/USAF/site/Resources/) | [DoD service members & families](https://www.militaryonesource.mil/)
+  * Questions/support: dod@oreilly.com
 
 ### Online Training Offered To College Students
 * [ODU Students - Lynda.com](odu.edu/lynda)
