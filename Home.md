@@ -31,6 +31,7 @@ The local library isn't just for books and magazines these days. Many offer cour
 * [JS for Cats](http://jsforcats.com)
 * [Learn JavaScript](http://learn-javascript.ericelliott.me/prelaunch/)
 * [Node School](http://nodeschool.io)
+* [Packt Publishing (free book every day)](https://www.packtpub.com/free-learning)
 * [W3Resource](http://www.w3resource.com/javascript-exercises/)
 
 ### NodeBots
